@@ -109,22 +109,23 @@ Jingyu Xiao, <span class="author-me">Zhongyi Zhang</span>, Yuxuan Wan, Yintong H
   </div>
 </div>
 
-
-<!-- 
 # 🍀 In Submission
 
-<style>
-.author-me {
-  background-color: #E3F2FD;
-  border: 1px solid #90CAF9;   
-  border-radius: 4px;
-  padding: 2px 6px;
-  color: #1565C0;             
-  font-weight: 600;
-}
-</style>
--->
+<div class='paper-box'>
+  <div class='paper-box-image'>
+    <div>
+      <div class="badge">In Submission</div>
+      <img src='images/VisualRepair.png' alt="VisualRepair" width="100%">
+    </div>
+  </div>
+  <div class='paper-box-text' markdown="1">
 
+**VisualRepair: Dynamic Tool Calling and Region Focusing for Visual Software Issue Repair** [[Paper]](https://arxiv.org/pdf/2607.14075)
+
+Jingyu Xiao, <span class="author-me">Zhongyi Zhang</span>, Haoran Hou, Yuxuan Wan, Yuan Jiang, Yintong Huo†, Michael R. Lyu
+
+  </div>
+</div>
 
 
 
