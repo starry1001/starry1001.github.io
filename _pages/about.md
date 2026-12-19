@@ -28,7 +28,7 @@ I am a first-year CSE Ph.D. student at [The Chinese University of Hong Kong](htt
 - 🎉🎉 2025.05: **LaTCoder**  has been accepted by KDD 2025!
 - 🎉🎉 2025.05: **Judge Anything**  has been selected as KDD 2025 D&B Oral!
 - 🎉🎉 2026.03: **EfficientUICoder**  has been accepted by FSE 2026!
-- 🎉🎉 2026.03: **VisualRepair**  has been accepted by ICSE 2027!
+- 🎉🎉 2026.12: **VisualRepair**  has been accepted by ICSE 2027!
 
 # 📝 Publications  
 
