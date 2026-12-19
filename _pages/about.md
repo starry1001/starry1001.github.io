@@ -28,6 +28,7 @@ I am a first-year CSE Ph.D. student at [The Chinese University of Hong Kong](htt
 - 🎉🎉 2025.05: **LaTCoder**  has been accepted by KDD 2025!
 - 🎉🎉 2025.05: **Judge Anything**  has been selected as KDD 2025 D&B Oral!
 - 🎉🎉 2026.03: **EfficientUICoder**  has been accepted by FSE 2026!
+- 🎉🎉 2026.03: **VisualRepair**  has been accepted by ICSE 2027!
 
 # 📝 Publications  
 
@@ -109,12 +110,11 @@ Jingyu Xiao, <span class="author-me">Zhongyi Zhang</span>, Yuxuan Wan, Yintong H
   </div>
 </div>
 
-# 🍀 In Submission
 
 <div class='paper-box'>
   <div class='paper-box-image'>
     <div>
-      <div class="badge">In Submission</div>
+      <div class="badge">ICSE 2027</div>
       <img src='images/VisualRepair.png' alt="VisualRepair" width="100%">
     </div>
   </div>
@@ -127,7 +127,7 @@ Jingyu Xiao, <span class="author-me">Zhongyi Zhang</span>, Haoran Hou, Yuxuan Wa
   </div>
 </div>
 
-
+<!-- # 🍀 In Submission -->
 
 
 # 🎖 Honors and Awards
